@@ -6,11 +6,15 @@ Also go to virtual machine settings -> network and set the internal network for 
 
 ## Exercise 1
 
-Open your previous virtual machine and set a static ip for eth0, 192.168.0.5 and netmask 255.255.255.0
+Open your previous virtual machine and set a static ip for eth0
+- ip: 192.168.0.5
+- netmask 255.255.255.0
 
 ## Exercise 2
 
-Open your second (the new one) virtual machine and set a static ip for eth0, 192.168.0.10 and netmask 255.255.255.0
+Open your second (the new one) virtual machine and set a static ip for eth0
+- ip: 192.168.0.10
+- netmask 255.255.255.0
 
 ## Exercise 3
 
