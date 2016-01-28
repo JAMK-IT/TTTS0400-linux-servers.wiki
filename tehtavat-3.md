@@ -1,6 +1,6 @@
 # Exercises - Third lesson
 
-For these exercises we need to make a new virtual machine. Do as you did the first time, Debian with 1gb memory etc, don't install desktop etc...
+For these exercises we need to make a new virtual machine. Do as you did the first time: Debian with 1gb memory, don't install desktop etc...
 
 Also go to virtual machine settings -> network and set the internal network for both of the machines!
 
