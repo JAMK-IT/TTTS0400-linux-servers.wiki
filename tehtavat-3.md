@@ -18,7 +18,7 @@ Open your second (the new one) virtual machine and set a static ip for eth0
 
 ## Exercise 3
 
-Type 'ifconfig' for both. How does the information differ within these virtual machines?
+Type 'ifconfig' for both. How does the output differ within these virtual machines?
 
 ## Exercise 4
 
