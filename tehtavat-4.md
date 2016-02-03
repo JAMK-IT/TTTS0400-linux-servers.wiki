@@ -16,8 +16,8 @@ How does the routing table look?
 
 Search from man pages or from internet how can you make following configurations? Check if your configurations work.
 
-- Verkkorajapinnan nostaminen ylös ja laskeminen alas
-- Verkkorajapinnan konfiguraatioiden näyttäminen
+- Network interface UP or DOWN
+- Showing the configuration of the interface
 - Reititystaulun tietojen näyttäminen
 - IP-osoitteen lisääminen verkkorajapintaan
 - IP-osoitteen tuhoaminen verkkorajapinnasta
