@@ -18,9 +18,9 @@ Search from man pages or from internet how can you make following configurations
 
 - Network interface UP or DOWN
 - Showing the configuration of the interface
-- Reititystaulun tietojen näyttäminen
-- IP-osoitteen lisääminen verkkorajapintaan
-- IP-osoitteen tuhoaminen verkkorajapinnasta
+- Showing the routing table information
+- Adding IP address to the interface IP-osoitteen lisääminen verkkorajapintaan
+- Deleting an IP address from the interface
 - Yhdyskäytävän lisääminen
 - Reitin tuhoaminen reititystaulusta 
 
