@@ -1,8 +1,12 @@
 # 1.
 
-Tee 3. virtuaalikone ja tee kuvaa vastaava verkkotopologia siten, että verkkokonfiguraatiot on tehty asetustiedostoon. Toisin sanoen, verkkoasetukset ovat pysyvät.
+**KUVA**
 
-Kytke keskimmäisestä koneesta reititys päälle ja testaa pingaamalla oman verkon toimivuus. Kokeilen siis pingata kaikki mahdolliset konbinaatiot omassa verkossa. Reunakoneiden välillä voit kokeilla myös optiota –R pingissä. Asenna reitittimeen Wireshark ja katso sillä mahdollisia virheviestejä/kyselyjä, jos verkko ei toimi. 
+Make (or clone) a third virtual machine. Then make a network topology for your virtual machines as in the picture above. Make the network configurations in a config file so that the changes will stay.
+
+Enable the routing for the machine in the middle and test the network with ping command. Ping all the possible combinations. You can also try the option -R for the outermost machines.
+
+Install Wireshark on the router machine and see possible error messages if the network is not working.
 
 # 2. Reititystaulut
 Miltä näyttävät koneiden reititystaulut?
