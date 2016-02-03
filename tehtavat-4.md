@@ -16,13 +16,13 @@ How does the routing table look?
 
 Search from man pages or from internet how can you make following configurations? Check if your configurations work.
 
-	•	Verkkorajapinnan nostaminen ylös ja laskeminen alas
-	•	Verkkorajapinnan konfiguraatioiden näyttäminen
-	•	Reititystaulun tietojen näyttäminen
-	•	IP-osoitteen lisääminen verkkorajapintaan
-	•	IP-osoitteen tuhoaminen verkkorajapinnasta
-	•	Yhdyskäytävän lisääminen
-	•	Reitin tuhoaminen reititystaulusta 
+- Verkkorajapinnan nostaminen ylös ja laskeminen alas
+- Verkkorajapinnan konfiguraatioiden näyttäminen
+- Reititystaulun tietojen näyttäminen
+- IP-osoitteen lisääminen verkkorajapintaan
+- IP-osoitteen tuhoaminen verkkorajapinnasta
+- Yhdyskäytävän lisääminen
+- Reitin tuhoaminen reititystaulusta 
 
 # 4. TCPDUMP
 
