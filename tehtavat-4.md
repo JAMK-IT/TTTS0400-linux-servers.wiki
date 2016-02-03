@@ -1,12 +1,12 @@
-Palvelinkäyttöjärjestelmät ja –arkkitehtuurit		Viikko 36-loppu
-Harjoitus	
+# 1.
 
-Tehtävä 1: Verkon rakentaminen
 Tee 3. virtuaalikone ja tee kuvaa vastaava verkkotopologia siten, että verkkokonfiguraatiot on tehty asetustiedostoon. Toisin sanoen, verkkoasetukset ovat pysyvät.
 
 Kytke keskimmäisestä koneesta reititys päälle ja testaa pingaamalla oman verkon toimivuus. Kokeilen siis pingata kaikki mahdolliset konbinaatiot omassa verkossa. Reunakoneiden välillä voit kokeilla myös optiota –R pingissä. Asenna reitittimeen Wireshark ja katso sillä mahdollisia virheviestejä/kyselyjä, jos verkko ei toimi. 
-Tehtävä 2: Reititystaulut
+
+# 2. Reititystaulut
 Miltä näyttävät koneiden reititystaulut?
+
 Tehtävä 3: Iptools2
 Selvitä ip komennon manuaalisivujen tai Internetin välityksellä miten saat tehtyä seuraavat konfiguraatit? Testaa komentojesi toimivuus
 	•	Verkkorajapinnan nostaminen ylös ja laskeminen alas
