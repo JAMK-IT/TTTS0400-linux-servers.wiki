@@ -8,8 +8,9 @@ Enable the routing for the machine in the middle and test the network with ping 
 
 Install Wireshark on the router machine and see possible error messages if the network is not working.
 
-# 2. Reititystaulut
-Miltä näyttävät koneiden reititystaulut?
+# 2. Routing table
+
+How does the routing table look?
 
 # 3. Iptools2
 Selvitä ip komennon manuaalisivujen tai Internetin välityksellä miten saat tehtyä seuraavat konfiguraatit? Testaa komentojesi toimivuus
