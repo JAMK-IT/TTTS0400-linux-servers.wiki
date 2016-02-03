@@ -13,7 +13,9 @@ Install Wireshark on the router machine and see possible error messages if the n
 How does the routing table look?
 
 # 3. Iptools2
-Selvitä ip komennon manuaalisivujen tai Internetin välityksellä miten saat tehtyä seuraavat konfiguraatit? Testaa komentojesi toimivuus
+
+Search from man pages or from internet how can you make following configurations? Check if your configurations work.
+
 	•	Verkkorajapinnan nostaminen ylös ja laskeminen alas
 	•	Verkkorajapinnan konfiguraatioiden näyttäminen
 	•	Reititystaulun tietojen näyttäminen
