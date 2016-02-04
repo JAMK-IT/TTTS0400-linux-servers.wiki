@@ -4,6 +4,8 @@
 
 Make (or clone) a third virtual machine. Then make a network topology for your virtual machines as in the picture  in the link above. Make the network configurations in a config file so that the changes will stay.
 
+(Remember to shutdown your vm and add more network interfaces from the virtualbox to the router machine. Also remember to reboot init.d/networking when making changes)
+
 Enable the routing for the machine in the middle and test the network with ping command. Ping all the possible combinations. You can also try the option -R for the outermost machines.
 
 Install Wireshark on the router machine and see possible error messages if the network is not working.
