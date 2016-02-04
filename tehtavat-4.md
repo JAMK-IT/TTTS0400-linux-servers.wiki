@@ -14,15 +14,15 @@ How does the routing table look?
 
 # 3. Iptools2
 
-Search from man pages or from internet how can you make following configurations? Check if your configurations work.
+Search from man pages or from internet how can you make following configurations with iptools2? Check if your configurations work.
 
 - Network interface UP or DOWN
 - Showing the configuration of the interface
 - Showing the routing table information
 - Adding IP address to the interface IP-osoitteen lisääminen verkkorajapintaan
 - Deleting an IP address from the interface
-- Yhdyskäytävän lisääminen
-- Reitin tuhoaminen reititystaulusta 
+- Adding a gateway
+- Deleting a route from the routing table
 
 # 4. TCPDUMP
 
@@ -32,8 +32,8 @@ Install and open the tcpdump (instructions: man tcpdump) to listen one of the in
 
 Get familiar with MTR tool. What can you do with it? See if it works.
 
-# 6. Yhdistetyn verkkokortin konfiguraatit
+# 6. Configuration of bound interfaces
 
-Etsi luennoissa annetusta lähteistä seuraavat asiat:
-	•	Selvitä mikä on yhdistetyn verkkokortin oletus arvo parametrille miimon?
-	•	Mitä tekevät moodit 1,3,5 ja 6?
+Search for materials & internet for following:
+- What is bound interfaces default value for parameter 'miimon'? 
+- What does modes 1,3,5 and 6 do?
