@@ -26,11 +26,11 @@ Search from man pages or from internet how can you make following configurations
 
 # 4. TCPDUMP
 
-Käynnistä reitittimellä Tcpdump ohjelma (katso ohjeet tcpdumpin manuaalisivuilta) kuuntelemaan jompaa kumpaa sisäisen verkon rajapintaa. Laita sitten reunimmaiset koneet pingaamaan keskenään ja tulkitse tcpdumpin tuloste.
+Install and open the tcpdump (instructions: man tcpdump) to listen one of the inner network interfaces. Then make the outermost machines to ping each other and check the output.
 
 # 5. MTR
 
-Tutustu MTR työkaluun. Mitä sillä voi tehdä. Testaa sen toiminta.
+Get familiar with MTR tool. What can you do with it? See if it works.
 
 # 6. Yhdistetyn verkkokortin konfiguraatit
 
