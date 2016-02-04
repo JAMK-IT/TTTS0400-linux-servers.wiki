@@ -1,6 +1,6 @@
 # 1.
 
-**KUVA**
+![](https://www.dropbox.com/s/07m62ltxrwi615j/Screenshot%202016-02-04%2011.28.53.png?dl=0)
 
 Make (or clone) a third virtual machine. Then make a network topology for your virtual machines as in the picture above. Make the network configurations in a config file so that the changes will stay.
 
