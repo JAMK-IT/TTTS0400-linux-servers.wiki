@@ -6,7 +6,7 @@
 
 Let's do this together.  
 
-You can find clean installation of Debian, with sudo installed from: \\\ghost\TEMP\TmpNelipa (user+pw: user/user)  
+You can find clean installation of Debian, with sudo installed from: \\\ghost\TEMP\TempNelipa (user+pw: user/user)  
 Take it, and clone it 3 times. **Remember to initialize MAC-address**  
 Name those clones VM1, VM2 and VMR.
 
