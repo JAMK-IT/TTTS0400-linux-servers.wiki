@@ -20,6 +20,7 @@ We're going to remake the network topology as in the image above. We se the gate
 - route -n
 - /etc/init.d/networking restart
 - /etc/network/interfaces
+- nano /etc/sysctl.conf
 - sysctl -p /etc/sysctl.
 - sysctl net.ipv4.ip_forward
 
