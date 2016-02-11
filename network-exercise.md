@@ -47,7 +47,7 @@ gateway: 10.0.0.1
 
 **Eth1:**
 
-address: 10.0.0.2  
-inet: 10.0.0.2  
+address: 10.0.1.2  
+inet: 10.0.1.2  
 netmask 255.255.255.0  
-gateway: 10.0.0.1  
+gateway: 10.0.1.1  
