@@ -10,7 +10,7 @@ You can find clean installation of Debian, with sudo installed from: \\\ghost\TE
 Take it, and clone it 3 times. **Remember to initialize MAC-address**  
 Name those clones VM1, VM2 and VMR.
 
-We're going to remake the network topology as in the image above. We se the gateways for vm1 and vm2 and enable packet forwardin on vmr so it works as a router. Then we should test if we can ping from v1 and vm2 to outside world. What happens? In the end we're going to configure NAT. [See the slides here](https://www.dropbox.com/s/uy7x22k74tydxhw/NAT.pdf?dl=0)
+We're going to remake the network topology as in the image above. We se the gateways for vm1 and vm2 and enable packet forwardign on vmr so it works as a router. Then we should test if we can ping from vm1 and vm2 to outside world. What happens? In the end we're going to configure NAT. [See the slides here](https://www.dropbox.com/s/uy7x22k74tydxhw/NAT.pdf?dl=0)
 
 ## Useful commands & locations
 
