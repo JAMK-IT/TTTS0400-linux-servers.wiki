@@ -25,15 +25,15 @@ Name those clones VM1, VM2 and VMR.
 
 ### VMR
 
-**Eth0:** DHCP
+**Eth0:** DHCP (broadcast from virtualbox)
 
-**Eth1:**
+**Eth1:** (internal from virtualbox)
 
 address: 10.0.0.1  
 inet: 10.0.0.1  
 netmask: 255.255.255.0  
 
-**Eth2:**
+**Eth2:** (internal from virtualbox)
 
 address: 10.0.1.1  
 inet: 10.0.1.1  
@@ -41,7 +41,7 @@ netmask 255.255.255.0
 
 ### VM1
 
-**Eth1:**
+**Eth0:** (internal from virtualbox)
 
 address: 10.0.0.2  
 inet: 10.0.0.2  
@@ -50,7 +50,7 @@ gateway: 10.0.0.1
 
 ### VM2
 
-**Eth1:**
+**Eth0:** (internal from virtualbox)
 
 address: 10.0.1.2  
 inet: 10.0.1.2  
