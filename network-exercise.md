@@ -13,14 +13,14 @@ Take it, and clone it 3 times. **Remember to initialize MAC-address** Name those
 
 **Eth0:** DHCP
 
-**Eth1:**:
+**Eth1:**
 
-address: 10.0.0.1
-inet: 10.0.0.1
-netmask: 255.255.255.0
+address: 10.0.0.1  
+inet: 10.0.0.1  
+netmask: 255.255.255.0  
 
 **Eth2:**
 
-address: 10.0.1.1
-inet: 10.0.1.1
-netmask 255.255.255.0
+address: 10.0.1.1  
+inet: 10.0.1.1  
+netmask 255.255.255.0  
