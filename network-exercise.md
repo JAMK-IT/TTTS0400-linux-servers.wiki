@@ -24,3 +24,21 @@ netmask: 255.255.255.0
 address: 10.0.1.1  
 inet: 10.0.1.1  
 netmask 255.255.255.0  
+
+### VM1
+
+**Eth1:**
+
+address: 10.0.0.2  
+inet: 10.0.0.2  
+netmask 255.255.255.0  
+gateway: 10.0.0.1  
+
+### VM2
+
+**Eth1:**
+
+address: 10.0.0.2  
+inet: 10.0.0.2  
+netmask 255.255.255.0  
+gateway: 10.0.0.1  
