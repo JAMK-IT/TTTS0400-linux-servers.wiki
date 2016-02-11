@@ -21,7 +21,7 @@ We're going to remake the network topology as in the image above. We se the gate
 - /etc/init.d/networking restart
 - /etc/network/interfaces
 - nano /etc/sysctl.conf
-- sysctl -p /etc/sysctl.
+- sysctl -p /etc/sysctl.conf
 - sysctl net.ipv4.ip_forward
 
 ## Interafes
