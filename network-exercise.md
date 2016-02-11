@@ -6,3 +6,21 @@
 
 You can find clean installation of Debian, with sudo installed from: \\ghost\TmpNelipa
 Take it, and clone it 3 times. **Remember to initialize MAC-address** Name those clones VM1, VM2 and VMR.
+
+## Interafes
+
+### VMR
+
+**Eth0:** DHCP
+
+**Eth1:**:
+
+address: 10.0.0.1
+inet: 10.0.0.1
+netmask: 255.255.255.0
+
+**Eth2:**
+
+address: 10.0.1.1
+inet: 10.0.1.1
+netmask 255.255.255.0
