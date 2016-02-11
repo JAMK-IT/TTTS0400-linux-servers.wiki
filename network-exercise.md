@@ -12,6 +12,7 @@ Name those clones VM1, VM2 and VMR.
 
 - ifconfig
 - ifup / ifdown
+- ping
 - route -n
 - /etc/init.d/networking restart
 - /etc/network/interfaces
