@@ -16,6 +16,8 @@ Name those clones VM1, VM2 and VMR.
 - route -n
 - /etc/init.d/networking restart
 - /etc/network/interfaces
+- sysctl -p /etc/sysctl.
+- sysctl net.ipv4.ip_forward
 
 ## Interafes
 
