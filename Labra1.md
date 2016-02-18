@@ -12,6 +12,8 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 
 ## Labratehtävät
 
+Tehtäväsarjoille 1.-3. voi asentaa vaan geneerisen virtuaalikoneen.
+
 ### 1. Users & groups
 
 - Lisää uudet käyttäjät 'jari', 'jari2' ja 'jari3'
