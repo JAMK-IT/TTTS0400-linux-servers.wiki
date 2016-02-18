@@ -19,11 +19,11 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 - Luo group nimeltä 'grouppi' ja lisää 'jari' kyseiseen grouppiin
 - Lukitse käyttäjän 'jari2' lukitsemalla salasana, sekä aseta 'jari3' salasana vanhentuneeksi
 
-### Packet management (repositories, wget, dkpg)
+### 2. Packet management (repositories, wget, dkpg)
 
-### Services, runlevels
+### 3. Services, runlevels
 
-### Networking, routing, NAT
+### 4. Networking, routing, NAT
 
 
 
