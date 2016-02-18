@@ -21,6 +21,11 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 
 ### 2. Packet management (repositories, wget, dkpg)
 
+- Selvitä mistä löytyy repositoriolista-tiedosto ja mitä se pitää sisällään
+- Etsi apt:llä pakettia nimeltä 'cowsay'. Mitä paketteja löytyy?
+ - Asenna se ja testaa toimiiko
+- 
+
 ### 3. Services, runlevels
 
 ### 4. Networking, routing, NAT
