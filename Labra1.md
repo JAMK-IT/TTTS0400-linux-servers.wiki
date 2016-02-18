@@ -18,6 +18,7 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 	- Miten/mistä löydät tietoa luomistasi käyttäjistä?
 - Luo group nimeltä 'grouppi' ja lisää 'jari' kyseiseen grouppiin
 - Lukitse käyttäjän 'jari2' lukitsemalla salasana, sekä aseta 'jari3' salasana vanhentuneeksi
+- Mitä tekee komento 'chage -E'
 
 ### 2. Packet management (repositories, wget, dkpg)
 
