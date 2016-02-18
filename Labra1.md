@@ -35,6 +35,11 @@ Tehtäväsarjoille 1.-3. voi asentaa vaan geneerisen virtuaalikoneen.
 
 ### 3. Services, runlevels
 
+- Tutki mitä palveluita löytyy ajotasolta 1.
+- Asenna 'ssh' ja selvitä mikä on alin ajotaso millä se pyörii, ja mikä on sen prioriteetti
+ - Käynnistä ssh ajotasoilla 2,3 ja 4 ja prioriteetilla 30
+ - Nosta sshd:n prioriteettia (vinkki: top, renice)
+
 ### 4. Networking, routing, NAT
 
 
