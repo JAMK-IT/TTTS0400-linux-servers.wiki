@@ -15,7 +15,8 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 ### 1. Users & groups
 
 - Lisää uudet käyttäjät 'jari', 'jari2' ja 'jari3'
-	- Miten/mistä löydät tietoa luomistasi käyttäjistä?
+ - Aseta heille salasanat
+ - Miten/mistä löydät tietoa luomistasi käyttäjistä?
 - Luo group nimeltä 'grouppi' ja lisää 'jari' kyseiseen grouppiin
 - Lukitse käyttäjän 'jari2' lukitsemalla salasana, sekä aseta 'jari3' salasana vanhentuneeksi
 - Mitä tekee komento 'chage -E'
