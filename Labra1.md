@@ -44,7 +44,7 @@ Asenna 2 virtuaalikonetta ja nimeä ne VR ja VM. Anna VR:lle 2 verkkokorttia joi
 
 Konfiguroi koneet seuraavasti:
 
-- VR:  
+- VR:
  - ETH0: ip dhcp:llä
  - ETH1: staattinen ip: 10.0.0.1, netmask: 255.255.255.0
 - VM:
