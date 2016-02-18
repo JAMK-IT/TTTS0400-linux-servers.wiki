@@ -23,8 +23,10 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 
 - Selvitä mistä löytyy repositoriolista-tiedosto ja mitä se pitää sisällään
 - Etsi apt:llä pakettia nimeltä 'cowsay'. Mitä paketteja löytyy?
- - Asenna se ja testaa toimiiko
-- 
+ - Asenna se, testaa ja poista se
+- Lataa nyt cowsay wgetillä: http://ftp.fi.debian.org/debian/pool/main/c/cowsay/cowsay_3.03+dfsg1-10_all.deb
+- Asenna se dkpg:ta käyttäen
+ - Testaa toimiiko
 
 ### 3. Services, runlevels
 
