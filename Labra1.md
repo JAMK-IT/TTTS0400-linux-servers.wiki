@@ -6,7 +6,7 @@ Labratehtävät raportoidaan JAMK:in viralliseen raportointipohjaan. Raportoinni
 
 Kaikki materiaalit sekä internetlähteet on käytettävissä. Vieruskaverin kanssa keskustelukin on sallittu mutta kaikille pitää antaa työrauha. Opettaja voi antaa vinkkejä tarvittaessa jos jää pahasti jumiin tehtävään tai ei ymmärrä tehtävänantoa.
 
-Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväksytty/hylätty.
+Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväksytty/hylätty, mutta sitä saatetaan katsoa myös kurssin loppuarvosanaa antaessa.
 
 ### Esimerkkivastaus
 
