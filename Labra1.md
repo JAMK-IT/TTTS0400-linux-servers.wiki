@@ -2,7 +2,7 @@
 
 ## Ohjeet
 
-Labratehtävät raportoidaan JAMK:in viralliseen raportointipohjaan (löytyykö?). Raportoinnissa tulee käyttää sekä screenshotteja komennoista ja syötteistä että myös ihan kirjoitettua tekstiä. Kuvaile vähän mitä komento tekee, miksi käytät kyseisiä optioita, voisiko asian tehdä toisin jne. Tärkeintä on tuoda ilmi että ymmärtää asian. Kts. esimerkki alempaa.
+Labratehtävät raportoidaan JAMK:in viralliseen raportointipohjaan (löytyykö?). Raportoinnissa tulee käyttää sekä screenshotteja komennoista ja syötteistä että myös ihan kirjoitettua tekstiä. Kuvaile vähän mitä komento tekee, miksi käytät kyseisiä optioita, voisiko asian tehdä toisin jne. Tärkeintä on tuoda ilmi että ymmärtää asian. Kts. esimerkki alhaalta.
 
 Labranetin Ghost-palvelimelta (\\ghost\TEMP\TempNelipa) löytyy puhtaat debian-imaget sekä 64- että 32-bittiselle asennukselle. Sudo on esiasennettu ja konffattu käyttäjälle. Sisältää käyttäjän 'user' jonka salasanakin on 'user'. Rootin salasana on 'root66' jos sitä tarvitsee.
 
