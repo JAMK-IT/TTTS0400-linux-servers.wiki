@@ -1,13 +1,13 @@
 # Labratehtävät 1
 
+## Ohjeet
+
 Labratehtävät raportoidaan JAMK:in viralliseen raportointipohjaan. Raportoinnissa tulee käyttää sekä screenshotteja komennoista ja syötteistä että myös ihan kirjoitettua tekstiä. Kuvaile vähän mitä komento tekee, miksi käytät kyseisiä parametreja, voisiko asian tehdä toisin jne. Tärkeintä on tuoda ilmi että ymmärtää asian.
-
-Esimerkki:
-
-    Selvitä mitä tekee komento chmod 777:
-
-
 
 Kaikki materiaalit sekä internetlähteet on käytettävissä. Vieruskaverin kanssa keskustelukin on sallittu mutta kaikille pitää antaa työrauha. Opettaja voi antaa vinkkejä tarvittaessa jos jää jumiin tehtävään tai ei ymmärrä tehtävänantoa.
 
 Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväksytty/hylätty.
+
+### Esimerkkivastaus
+
+**Selvitä mitä tekee komento `chmod 777`**
