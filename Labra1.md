@@ -32,7 +32,7 @@ Tehtäväsarjoille 1.-3. voi asentaa vaan geneerisen virtuaalikoneen.
 - Lataa nyt cowsay wgetillä: http://ftp.fi.debian.org/debian/pool/main/c/cowsay/cowsay_3.03+dfsg1-10_all.deb
 - Asenna se dpkg:ta käyttäen
  - Testaa toimiiko ja poista paketti dpkg:llä
-- Mitä tekee dpkg -l ja dpkg -p
+- Mitä tekee `dpkg -l` ja `dpkg -p`?
 
 ### 3. Services, runlevels
 
