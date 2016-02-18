@@ -46,7 +46,7 @@ Konfiguroi koneet seuraavasti:
 
 **VR:**  
 ETH0: ip dhcp:llä  
-ETH1: staattinen ip: 10.0.0.1, netmask: 255.255.255.0
+ETH1: staattinen ip: 10.0.0.1, netmask: 255.255.255.0  
 **VM:**  
 ETH0: staattinen ip: 10.0.0.2, netmask: 255.255.255.0, gateway: 10.0.0.1
 
