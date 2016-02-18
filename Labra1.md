@@ -59,14 +59,7 @@ ETH0: staattinen ip: 10.0.0.2, netmask: 255.255.255.0, gateway: 10.0.0.1
 - Konfiguroi NAT päälle VR:ään
  - Kokeile pingata ulkoverkkoon VM:ltä, 8.8.8.8
 
-### 5. Bonus-tehtäviä
-
-- Selvitä aiemmin asennetun sshd prosessin prioriteetti ja vaihda sen nice-arvoksi 10
-- 
-
-
-
-## Esimerkkivastaus
+## Esimerkkivastaus (lyhyin hyväksyttävä)
 
 **Selvitä mitä tekee komento 'chmod -R 755'**:
 
