@@ -4,7 +4,7 @@ Labratehtävät raportoidaan JAMK:in viralliseen raportointipohjaan. Raportoinni
 
 Esimerkki:
 
-    **Selvitä mitä tekee komento `chmod 777`**
+    Selvitä mitä tekee komento chmod 777:
 
 
 
