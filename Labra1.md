@@ -43,11 +43,11 @@ Tehtäväsarjoille 1.-3. voi asentaa vaan geneerisen virtuaalikoneen.
 - Asenna 2 virtuaalikonetta ja nimeä ne VR ja VM. Anna VR:lle 2 verkkokorttia joista toinen bridged ja toinen internal. VM:lle yksi joka on internal.
 - Konfiguroi koneet seuraavasti:
 
-**VR:**  
-- ETH0: ip dhcp:llä
-- ETH1: staattinen ip: 10.0.0.1, netmask: 255.255.255.0  
-**VM:**  
-- ETH0: staattinen ip: 10.0.0.2, netmask: 255.255.255.0, gateway: 10.0.0.1
+- VR:  
+ - ETH0: ip dhcp:llä
+ - ETH1: staattinen ip: 10.0.0.1, netmask: 255.255.255.0  
+- VM:  
+ - ETH0: staattinen ip: 10.0.0.2, netmask: 255.255.255.0, gateway: 10.0.0.1
 
 ### 5. Bonus-tehtäviä
 
