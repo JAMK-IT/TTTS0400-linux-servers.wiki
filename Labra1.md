@@ -16,3 +16,15 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 ![](http://i.imgur.com/TZxCSbz.png)
 
 Chmod-komennolla hallitaan kansion lukuoikeuksia (permissions). -R optio tekee käskystä rekursiivisen eli kaikki ala-kansiot saa samat oikeudet. 755 määrittää omistajalle luku, kirjoitus ja ajo-oikeudet. Group sekä muut käyttäjät saa vain luku ja ajo-oikeudet. Nämä tarkistettiin ls -la komennolla josta näemme oikeudet (rwxr-xr-x). 
+
+## Labratehtävät
+
+### Users & groups
+
+### Repositories
+
+### Wget, dkpg
+
+### Services, runlevels
+
+### Networking, routing, NAT
