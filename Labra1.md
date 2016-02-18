@@ -12,7 +12,7 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 
 ## Labratehtävät
 
-### Users & groups
+### 1. Users & groups
 
 - Lisää uudet käyttäjät 'jari', 'jari2' ja 'jari3'
 	- Miten/mistä löydät tietoa luomistasi käyttäjistä?
