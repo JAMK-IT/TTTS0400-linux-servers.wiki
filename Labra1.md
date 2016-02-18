@@ -21,9 +21,7 @@ Chmod-komennolla hallitaan kansion lukuoikeuksia (permissions). -R optio tekee k
 
 ### Users & groups
 
-### Repositories
-
-### Wget, dkpg
+### Packet management (repositories, wget, dkpg)
 
 ### Services, runlevels
 
