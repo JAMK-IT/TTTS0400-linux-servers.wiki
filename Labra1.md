@@ -25,6 +25,8 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 
 ### Networking, routing, NAT
 
+
+
 ## Esimerkkivastaus
 
 **Selvitä mitä tekee komento 'chmod -R 755'**:
