@@ -10,4 +10,4 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 
 ### Esimerkkivastaus
 
-**Selvitä mitä tekee komento `chmod 777`**
+**Selvitä mitä tekee komento 'chmod 777'**
