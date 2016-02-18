@@ -23,6 +23,11 @@ Chmod-komennolla hallitaan kansion lukuoikeuksia (permissions). -R optio tekee k
 
 ### Users & groups
 
+- Lisää uudet käyttäjät 'jari', 'jari2' ja 'jari3' // useradd -m tunnus
+	- Miten/mistä löydät tietoa luomistasi käyttäjistä? // /etc/passwd /etc/shadow 
+- Luo group nimeltä 'grouppi' ja lisää 'jari' kyseiseen grouppiin
+- Lukitse käyttäjän 'jari2' lukitsemalla salasana, sekä aseta 'jari3' salasana vanhentuneeksi
+
 ### Packet management (repositories, wget, dkpg)
 
 ### Services, runlevels
