@@ -8,7 +8,7 @@ Labranetin Ghost-palvelimelta (\\ghost\TEMP\TempNelipa) löytyy puhtaat debian-i
 
 Kaikki materiaalit sekä internetlähteet on käytettävissä. Vieruskaverin kanssa keskustelukin on sallittu mutta kaikille pitää antaa työrauha. Opettaja voi antaa vinkkejä tarvittaessa jos jää pahasti jumiin tehtävään tai ei ymmärrä tehtävänantoa.
 
-Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväksytty/hylätty, mutta sitä saatetaan katsoa myös kurssin loppuarvosanaa antaessa.
+Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväksytty/hylätty, mutta sitä saatetaan katsoa myös kurssin loppuarvosanaa antaessa; sitä varten lopussa on myös ei-pakollisia bonustehtäviä.
 
 ## Labratehtävät
 
@@ -40,9 +40,18 @@ Tehtäväsarjoille 1.-3. voi asentaa vaan geneerisen virtuaalikoneen.
 
 ### 4. Networking, routing, NAT
 
-### Bonus 
+- Asenna 2 virtuaalikonetta ja nimeä ne VR ja VM. Anna VR:lle 2 verkkokorttia joista toinen bridged ja toinen internal. VM:lle yksi joka on internal.
+- Konfiguroi koneet seuraavasti:
+ - VR:
+  - ETH0: ip dhcp:llä
+  - ETH1: staattinen ip: 10.0.0.1, netmask: 255.255.255.0
+ - VM:
+  - ETH0: staattinen ip: 10.0.0.2, netmask: 255.255.255.0, gateway: 10.0.0.1
 
-- **Bonustehtävä** Selvitä sshd prosessin prioriteetti ja vaihda sen NI-arvoksi 10 (nyt joutuu käyttää googlea, vinkki: nice-arvo, top, renice)
+### 5. Bonus-tehtäviä
+
+- Selvitä aiemmin asennetun sshd prosessin prioriteetti ja vaihda sen nice-arvoksi 10
+- 
 
 
 
