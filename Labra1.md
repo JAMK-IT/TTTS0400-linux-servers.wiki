@@ -4,6 +4,13 @@
 
 Labratehtävät raportoidaan JAMK:in viralliseen raportointipohjaan (löytyykö?). Raportoinnissa tulee käyttää sekä screenshotteja komennoista ja syötteistä että myös ihan kirjoitettua tekstiä. Kuvaile vähän mitä komento tekee, miksi käytät kyseisiä optioita, voisiko asian tehdä toisin jne. Tärkeintä on tuoda ilmi että ymmärtää asian. Kts. esimerkki alempaa.
 
+Labranetin Ghost-palvelimelta löytyy puhtaat debian-imaget sekä 64- että 32-bittiselle asennukselle. Sudo on esiasennettu ja konffattu käyttäjälle. Käyttäjätunnukset
+
+- root
+ - Password: root66
+- user
+ - Password: user
+
 Kaikki materiaalit sekä internetlähteet on käytettävissä. Vieruskaverin kanssa keskustelukin on sallittu mutta kaikille pitää antaa työrauha. Opettaja voi antaa vinkkejä tarvittaessa jos jää pahasti jumiin tehtävään tai ei ymmärrä tehtävänantoa.
 
 Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväksytty/hylätty, mutta sitä saatetaan katsoa myös kurssin loppuarvosanaa antaessa.
