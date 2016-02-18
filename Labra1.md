@@ -40,7 +40,7 @@ Tehtäväsarjoille 1.-3. voi asentaa vaan geneerisen virtuaalikoneen.
 
 ### 4. Networking, routing, NAT
 
-- Asenna 2 virtuaalikonetta ja nimeä ne VR ja VM. Anna VR:lle 2 verkkokorttia joista toinen bridged ja toinen internal. VM:lle yksi joka on internal.  
+Asenna 2 virtuaalikonetta ja nimeä ne VR ja VM. Anna VR:lle 2 verkkokorttia joista toinen bridged ja toinen internal. VM:lle yksi joka on internal.  
 
 Konfiguroi koneet seuraavasti:
 
@@ -49,6 +49,11 @@ Konfiguroi koneet seuraavasti:
  - ETH1: staattinen ip: 10.0.0.1, netmask: 255.255.255.0  
 - VM:  
  - ETH0: staattinen ip: 10.0.0.2, netmask: 255.255.255.0, gateway: 10.0.0.1
+
+- Konfiguroi routing päälle VR:ään
+ - Pingaile VM:llä kumpaakin VR:n porttia ja tutki syötteitä
+- Konfiguroi NAT päälle VR:ään
+ - Kokeile pingata ulkoverkkoon VM:ltä, 8.8.8.8
 
 ### 5. Bonus-tehtäviä
 
