@@ -8,7 +8,7 @@ Labranetin Ghost-palvelimelta (\\ghost\TEMP\TempNelipa) löytyy puhtaat debian-i
 
 Kaikki materiaalit sekä internetlähteet on käytettävissä. Vieruskaverin kanssa keskustelukin on sallittu mutta kaikille pitää antaa työrauha. Opettaja voi antaa vinkkejä tarvittaessa jos jää pahasti jumiin tehtävään tai ei ymmärrä tehtävänantoa.
 
-Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväksytty/hylätty, mutta sitä saatetaan katsoa myös kurssin loppuarvosanaa antaessa; sitä varten lopussa on myös ei-pakollisia bonustehtäviä.
+Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväksytty/hylätty, mutta sitä saatetaan katsoa myös kurssin loppuarvosanaa antaessa.
 
 ## Labratehtävät
 
@@ -59,7 +59,7 @@ ETH0: staattinen ip: 10.0.0.2, netmask: 255.255.255.0, gateway: 10.0.0.1
 - Konfiguroi NAT päälle VR:ään
  - Kokeile pingata ulkoverkkoon VM:ltä, 8.8.8.8
 
-## Esimerkkivastaus (lyhyin hyväksyttävä)
+## Esimerkkivastaus
 
 **Selvitä mitä tekee komento 'chmod -R 755'**:
 
