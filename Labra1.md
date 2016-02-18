@@ -11,3 +11,5 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 ### Esimerkkivastaus
 
 **Selvitä mitä tekee komento 'chmod -R 777'**
+
+![](http://i.imgur.com/ii0g3vC.png)
