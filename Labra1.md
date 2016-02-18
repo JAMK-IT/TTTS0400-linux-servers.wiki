@@ -40,8 +40,9 @@ Tehtäväsarjoille 1.-3. voi asentaa vaan geneerisen virtuaalikoneen.
 
 ### 4. Networking, routing, NAT
 
-- Asenna 2 virtuaalikonetta ja nimeä ne VR ja VM. Anna VR:lle 2 verkkokorttia joista toinen bridged ja toinen internal. VM:lle yksi joka on internal.
-- Konfiguroi koneet seuraavasti:
+- Asenna 2 virtuaalikonetta ja nimeä ne VR ja VM. Anna VR:lle 2 verkkokorttia joista toinen bridged ja toinen internal. VM:lle yksi joka on internal.  
+
+Konfiguroi koneet seuraavasti:
 
 - VR:  
  - ETH0: ip dhcp:llä
