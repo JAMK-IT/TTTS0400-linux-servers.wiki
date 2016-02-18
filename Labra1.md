@@ -28,8 +28,8 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 - Etsi apt:llä pakettia nimeltä 'cowsay'. Mitä paketteja löytyy?
  - Asenna se, testaa ja poista se
 - Lataa nyt cowsay wgetillä: http://ftp.fi.debian.org/debian/pool/main/c/cowsay/cowsay_3.03+dfsg1-10_all.deb
-- Asenna se dkpg:ta käyttäen
- - Testaa toimiiko
+- Asenna se dpkg:ta käyttäen
+ - Testaa toimiiko ja poista paketti dpkg:llä
 
 ### 3. Services, runlevels
 
