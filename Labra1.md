@@ -37,7 +37,7 @@ Tehtäväsarjoille 1.-3. voi asentaa vaan geneerisen virtuaalikoneen.
 
 - Selvitä miten Debianin ajotasot eroaa toisistaan
 - Tutki mitä palveluita löytyy ajotasolta 1.
-- Asenna 'ssh' ja selvitä mikä on alin ajotaso millä se pyörii ja mikä on sen käynnistysprioriteetti
+- Asenna 'ssh', selvitä mikä on alin ajotaso millä se pyörii ja mikä on sen käynnistysprioriteetti
 
 ### 4. Networking, routing, NAT
 
