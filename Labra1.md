@@ -10,15 +10,6 @@ Kaikki materiaalit sekä internetlähteet on käytettävissä. Vieruskaverin kan
 
 Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväksytty/hylätty, mutta sitä saatetaan katsoa myös kurssin loppuarvosanaa antaessa.
 
-### Esimerkkivastaus
-
-**Selvitä mitä tekee komento 'chmod -R 755'**:
-
-![](http://i.imgur.com/ii0g3vC.png)  
-![](http://i.imgur.com/TZxCSbz.png)
-
-Chmod-komennolla hallitaan kansion lukuoikeuksia (permissions). -R optio tekee käskystä rekursiivisen eli kaikki ala-kansiot saa samat oikeudet. 755 määrittää omistajalle luku, kirjoitus ja ajo-oikeudet. Group sekä muut käyttäjät saa vain luku ja ajo-oikeudet. Nämä tarkistettiin ls -la komennolla josta näemme oikeudet (rwxr-xr-x). 
-
 ## Labratehtävät
 
 ### Users & groups
@@ -33,3 +24,12 @@ Chmod-komennolla hallitaan kansion lukuoikeuksia (permissions). -R optio tekee k
 ### Services, runlevels
 
 ### Networking, routing, NAT
+
+## Esimerkkivastaus
+
+**Selvitä mitä tekee komento 'chmod -R 755'**:
+
+![](http://i.imgur.com/ii0g3vC.png)  
+![](http://i.imgur.com/TZxCSbz.png)
+
+Chmod-komennolla hallitaan kansion lukuoikeuksia (permissions). -R optio tekee käskystä rekursiivisen eli kaikki ala-kansiot saa samat oikeudet. 755 määrittää omistajalle luku, kirjoitus ja ajo-oikeudet. Group sekä muut käyttäjät saa vain luku ja ajo-oikeudet. Nämä tarkistettiin ls -la komennolla josta näemme oikeudet (rwxr-xr-x). 
