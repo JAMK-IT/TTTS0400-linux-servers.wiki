@@ -37,10 +37,12 @@ Tehtäväsarjoille 1.-3. voi asentaa vaan geneerisen virtuaalikoneen.
 
 - Tutki mitä palveluita löytyy ajotasolta 1.
 - Asenna 'ssh' ja selvitä mikä on alin ajotaso millä se pyörii ja mikä on sen käynnistysprioriteetti
- - **Bonustehtävä** Selvitä sshd prosessin prioriteetti ja vaihda sen NI-arvoksi 10 (nyt joutuu käyttää googlea, vinkki: nice-arvo, top, renice)
 
 ### 4. Networking, routing, NAT
 
+### Bonus 
+
+- **Bonustehtävä** Selvitä sshd prosessin prioriteetti ja vaihda sen NI-arvoksi 10 (nyt joutuu käyttää googlea, vinkki: nice-arvo, top, renice)
 
 
 
