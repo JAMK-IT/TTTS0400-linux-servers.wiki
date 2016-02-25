@@ -10,7 +10,7 @@ Selvitä logien prioriteettien erot?
 
 ## Tehtävä 3
 
-Mistä palveluista ja minkälaisia tietoja (prioriteetti) kerätään ja mihin tiedostoon Ubuntussa?
+Mistä palveluista ja minkälaisia tietoja (prioriteetti) kerätään ja mihin tiedostoon Debianissa?
 
 ## Tehtävä 4
 
