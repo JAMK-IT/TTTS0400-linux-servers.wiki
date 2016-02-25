@@ -1,4 +1,4 @@
-Lue läpi ARP/RARP/DHCP sekä DNS teoriaslaidit (perusperiaatteet pitää tietää kokeessa. **Löytyy myös ghostilta!**). Jos teet labraa nyt niin tarkasta omalla ajallasi arp-taulu sekä konfiguroi DHCP routterillesi niin että vm1 ja vm2 saavat dhcp:lla dynaamisesti ip:n.
+Lue läpi ARP/RARP/DHCP, DNS sekä Log files teoriaslaidit (perusperiaatteet pitää tietää kokeessa. **Löytyy ghostilta!**). Jos teet labraa nyt niin lue  omalla ajallasi slaidit, tarkista arp-taulun peruskomennot sekä konfiguroi DHCP routterillesi niin että vm1 ja vm2 saavat dhcp:lla dynaamisesti ip:n.
 
 Tee logeihin liittyen seuraavat tehtävät:
 
