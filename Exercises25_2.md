@@ -1,0 +1,17 @@
+Lue läpi ARP/RARP/DHCP sekä DNS teoriaslaidit (perusperiaatteet pitää tietää kokeessa). **Löytyy myös ghostilta!** Tee logeihin liittyen seuraavat tehtävät:
+
+## Tehtävä 1 
+
+Mitä log-tiedostoja on Debianissa oletuksena?
+
+## Tehtävä 2
+
+Selvitä logien prioriteettien erot?
+
+## Tehtävä 3
+
+Mistä palveluista ja minkälaisia tietoja (prioriteetti) kerätään ja mihin tiedostoon Ubuntussa?
+
+## Tehtävä 4
+
+Ohjaa kaikki daemonien tuottamat log-tiedot daemon.log tiedostoon. Käynnistä DHCP-palvelin uudestaan ja tarkista, että logit tulevat kyseiseen tiedostoon. Muuta daemonien tuottaamaa log-tiedostoa siten, että vain warn- ja info-prioriteetilla tuleva tieto tulee tiedostoon. 
