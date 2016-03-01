@@ -2,7 +2,7 @@
 
 ![](http://i.imgur.com/QzjwGYF.jpg)
 
-## Parannusehdotuksia
+## Parannusehdotuksia (usein esiintyneet)
 
 - **Enemmän yhdessä tekemistä**
 - Selkeämmät materiaalit, enemmän sisältöä
