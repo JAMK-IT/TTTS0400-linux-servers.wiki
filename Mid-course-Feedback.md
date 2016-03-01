@@ -1,6 +1,6 @@
 # Mid-course feedback
 
-![](http://i.imgur.com/JOLKdMx.jpg)
+![](http://i.imgur.com/QzjwGYF.jpg)
 
 ## Parannusehdotuksia
 
