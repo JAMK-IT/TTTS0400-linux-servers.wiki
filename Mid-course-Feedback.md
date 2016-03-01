@@ -5,9 +5,5 @@
 ## Parannusehdotuksia
 
 - **Enemmän yhdessä tekemistä**
-- Selkeämmät materiaalit
-- Enemmän sisältöä
-- Osaamistavoittee selkeämmiksi
-- Arviointikriteerit selkeämmiksi
-- Pois kalvoista lukeminen
-- Kaikki materiaalit samaan paikkaan
+- Selkeämmät materiaalit, enemmän sisältöä
+- Osaamistavoitteet ja arviointikriteerit selkeämmiksi
