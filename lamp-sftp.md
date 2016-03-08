@@ -60,6 +60,10 @@ Ja ajetaan vielä set-up scripti:
 
     sudo /usr/bin/mysql_secure_installation
 
+Asetuksilla ei niin väliä, niitä voidaan muuttaa konffeista myöhemminkin. Voit laittaa vaikka ensimmäiseen N koska root-salasana jo löytyy ja loppuihin Y.
+
+**PHP**
+
 
 
 ## SFTP
