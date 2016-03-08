@@ -68,7 +68,9 @@ Then let's install php:
 
     sudo apt-get install php5
 
+On hyvä tarkistaa apachen konffeista `/etc/apache2/mods-enabled/dir.conf` että index.php on luokiteltu directory indexien joukkoon.
 
+![](http://i.imgur.com/W1B8jze.png)
 
 
 ## SFTP
