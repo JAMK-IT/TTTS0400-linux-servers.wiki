@@ -48,7 +48,11 @@ Tutki apachen konffeja tiedostoista itse lukien sekä vaikka täältä: https://
 
 **Mysql**
 
+Asennetaan mysql seuraavalla rivillä:
 
+    sudo apt-get install mysql-server php5-mysql
+
+Asennuksen aikana meidän kuuluu antaa mysql:lle root-salasana.
 
 ## SFTP
 
