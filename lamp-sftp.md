@@ -6,6 +6,8 @@
 
 LAMP-termillä tarkoitetaan palvelustäkkiä. Tulee sanoista: Linux, Apache, Mysql ja PHP.
 
+**Linux** on alusta minkä päällä Apache, Mysql ja PHP tässä tapauksessa pyörii. Se voi olla myös UNIX tai vaikka Windows (wamp)
+
 **Apache** on http-serveri. Erittäin yleinen verkossa. Vaihtoehtona esim nginx.
 
 **Mysql** on tietokantapalvelin, myös erittäin yleinen verkosssa ja useat palvelut nojaa siihen. Nykyään paljon myös ns. no-sql tietokantoja jotka ei tätä palvelua tarvitse.
