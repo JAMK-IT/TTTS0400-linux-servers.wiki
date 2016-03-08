@@ -64,6 +64,11 @@ Asetuksilla ei niin väliä, niitä voidaan muuttaa konffeista myöhemminkin. Vo
 
 **PHP**
 
+Then let's install php:
+
+    sudo apt-get install php5
+
+
 
 
 ## SFTP
