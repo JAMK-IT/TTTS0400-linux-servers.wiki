@@ -24,6 +24,9 @@ Lisätietoa:
 
 ### Asennus ja konffaus
 
+**Apache**
+
+Aloitetaan asennus Apachesta.
 
 ## SFTP
 
