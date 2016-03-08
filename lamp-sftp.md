@@ -34,5 +34,9 @@ Nyt Apache2 on asennettu. Se käynnistyy ja toimii suoraan. Voimme testata sitä
 
     sudo ifconfig eth0
 
+Jos verkkokorttityyppinä on bridged, pystymme katsomaan host-koneemme selaimella toimiiko palvelu:
+
+![](http://i.imgur.com/Od2hMFo.png)
+
 ## SFTP
 
