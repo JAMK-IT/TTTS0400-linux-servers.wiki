@@ -4,7 +4,7 @@
 
 ### Yleisesti
 
-LAMP-termillä tarkoitetaan palvelustäkkiä. Tulee sanoista: Linux, [Apache](https://httpd.apache.org/), [Mysql](http://dev.mysql.com/doc/), [PHP](http://php.net/).
+LAMP-termillä tarkoitetaan palvelustäkkiä. Tulee sanoista: Linux, Apache, Mysql ja PHP.
 
 **Apache** on http-serveri. Erittäin yleinen verkossa. Vaihtoehtona esim nginx.
 
@@ -13,6 +13,11 @@ LAMP-termillä tarkoitetaan palvelustäkkiä. Tulee sanoista: Linux, [Apache](ht
 **PHP** on ohjelmointikieli jota todella moni palvelimella pyörivä palvelu tarvitsee.
 
 LAMP on siis "pino" teknologiaa joita erittäin iso osa tyypillisistä verkkopalveluista tarvitsee toimiakseen. Siksi LAMP:in asennus sekä konfigurointi on tärkeää osata.
+
+- [LAMP](https://en.wikipedia.org/wiki/LAMP_(software_bundle))
+- [Apache]((https://httpd.apache.org/)
+- [Mysql](http://dev.mysql.com/doc/)
+- [PHP](http://php.net/)
 
 ### Asennus ja konffaus
 
