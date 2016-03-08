@@ -42,5 +42,7 @@ Entäs apachen konffit? Ne löytyvät seuraavasta kansiosta:
 
     cd /etc/apache2
 
+![](http://i.imgur.com/iyVTJDn.png)
+
 ## SFTP
 
