@@ -14,6 +14,7 @@ LAMP-termillä tarkoitetaan palvelustäkkiä. Tulee sanoista: Linux, Apache, Mys
 
 LAMP on siis "pino" teknologiaa joita erittäin iso osa tyypillisistä verkkopalveluista tarvitsee toimiakseen. Siksi LAMP:in asennus sekä konfigurointi on tärkeää osata.
 
+Lisätietoa:
 - [LAMP](https://en.wikipedia.org/wiki/LAMP_(software_bundle))
 - [Apache](https://httpd.apache.org/)
 - [Mysql](http://dev.mysql.com/doc/)
