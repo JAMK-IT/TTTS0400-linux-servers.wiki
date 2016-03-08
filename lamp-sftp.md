@@ -46,5 +46,9 @@ Entäs apachen konffit? Ne löytyvät seuraavasta kansiosta:
 
 **Tutki apachen konffeja tiedostoista sekä esim. [täältä](https://www.digitalocean.com/community/tutorials/how-to-configure-the-apache-web-server-on-an-ubuntu-or-debian-vps)**
 
+**Mysql**
+
+
+
 ## SFTP
 
