@@ -75,3 +75,4 @@ On hyvä tarkistaa apachen konffeista `/etc/apache2/mods-enabled/dir.conf` että
 
 ## SFTP
 
+SFTP on tiedostonsiirtoprotokolla. https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol
