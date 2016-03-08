@@ -38,5 +38,9 @@ Jos verkkokorttityyppinä on bridged, pystymme katsomaan host-koneemme selaimell
 
 ![](http://i.imgur.com/Od2hMFo.png)
 
+Entäs apachen konffit? Ne löytyvät seuraavasta kansiosta:
+
+    cd /etc/apache2
+
 ## SFTP
 
