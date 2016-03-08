@@ -52,7 +52,15 @@ Asennetaan mysql seuraavalla rivillä:
 
     sudo apt-get install mysql-server php5-mysql
 
-Asennuksen aikana meidän kuuluu antaa mysql:lle root-salasana.
+Asennuksen aikana meidän kuuluu antaa mysql:lle root-salasana. Tämän jälkeen mysql pitää aktivoida seuraavalla rivillä:
+
+    sudo mysql_install_db
+
+Ja ajetaan vielä set-up scripti:
+
+    sudo /usr/bin/mysql_secure_installation
+
+
 
 ## SFTP
 
