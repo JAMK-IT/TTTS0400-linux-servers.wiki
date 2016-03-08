@@ -44,7 +44,7 @@ Entäs apachen konffit? Ne löytyvät seuraavasta kansiosta:
 
 ![](http://i.imgur.com/iyVTJDn.png)
 
-Tutki apachen konffeja tiedostoista sekä esim. **[täältä](https://www.digitalocean.com/community/tutorials/how-to-configure-the-apache-web-server-on-an-ubuntu-or-debian-vps)**
+Tutki apachen konffeja tiedostoista itse lukien sekä vaikka täältä: https://www.digitalocean.com/community/tutorials/how-to-configure-the-apache-web-server-on-an-ubuntu-or-debian-vps
 
 **Mysql**
 
