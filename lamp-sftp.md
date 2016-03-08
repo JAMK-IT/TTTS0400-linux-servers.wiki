@@ -26,7 +26,9 @@ Lisätietoa:
 
 **Apache**
 
-Aloitetaan asennus Apachesta.
+Aloitetaan asennus Apachesta. Käytämme uusinta versiota jonka saamme asennettua seuraavalla komennolla.
+
+    sudo apt-get install apache2
 
 ## SFTP
 
