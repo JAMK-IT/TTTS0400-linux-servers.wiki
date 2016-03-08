@@ -83,3 +83,8 @@ Aloitetaan asentamalla openssh-server
 
 Ssh:n konffit löytyvät `/etc/ssh/`
 
+Kokeillaan ottaa toisella koneella yhteys ssh:lla. (toinen vm tai esim Putty Windowsissa)
+
+    ssh user@yourip
+
+** JATKA TÄSTÄ SITTEN ET TESTATAAN SFTP TIEDOSTOSIIRTO JA SEN JÄLKEEN ASENNETAAN PHPMYADMIN TAI SIT TEHTÄVÄKSI SE**
