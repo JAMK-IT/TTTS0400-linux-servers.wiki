@@ -76,3 +76,10 @@ On hyvä tarkistaa apachen konffeista `/etc/apache2/mods-enabled/dir.conf` että
 ## SFTP
 
 SFTP on tiedostonsiirtoprotokolla. https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol
+
+Aloitetaan asentamalla openssh-server
+
+    sudo apt-get install openssh-server
+
+Ssh:n konffit löytyvät `/etc/ssh/`
+
