@@ -30,5 +30,9 @@ Aloitetaan asennus Apachesta. Käytämme uusinta versiota jonka saamme asennettu
 
     sudo apt-get install apache2
 
+Nyt Apache2 on asennettu. Se käynnistyy ja toimii suoraan. Voimme testata sitä heti. Otetaan selville virtuaalikoneen ip-osoite:
+
+    sudo ifconfig eth0
+
 ## SFTP
 
