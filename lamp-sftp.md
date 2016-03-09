@@ -78,7 +78,9 @@ Testataan vielä php:n toiminta. Mennään kansioon `/var/www/html` ja luodaan t
         phpinfo();
     ?>
 
-Nyt mennään selaimella omaan ip:hen ja laitetaan perään `/info.php`, toimiiko?
+Nyt mennään selaimella omaan ip:hen ja laitetaan perään `/info.php`, pitäisi näyttää tältä:
+
+![](http://i.imgur.com/mWEBRYh.png)
 
 ## SFTP
 
