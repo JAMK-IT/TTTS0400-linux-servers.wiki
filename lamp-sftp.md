@@ -72,6 +72,13 @@ On hyvä tarkistaa apachen konffeista `/etc/apache2/mods-enabled/dir.conf` että
 
 ![](http://i.imgur.com/W1B8jze.png)
 
+Testataan vielä php:n toiminta. Mennään kansioon `/var/www/html` ja luodaan tiedosto `sudo nano info.php`, jonka sisään:
+
+    <?php
+        phpinfo();
+    ?>
+
+Nyt mennään selaimella omaan ip:hen ja laitetaan perään `/info.php`, toimiiko?
 
 ## SFTP
 
