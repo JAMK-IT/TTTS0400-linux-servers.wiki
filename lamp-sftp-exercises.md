@@ -1,6 +1,6 @@
 # LAMP, SSH, SFTP - Harjoituksia
 
-- Vaihda apache kuuntelemaan porttia :8080
+- Vaihda apache kuuntelemaan porttia :8080 ja kokeile selaimella
 - Muuta apachen "logitasoa" (vaihda esim noticeksi)
 - Kokeile kirjautua ssh:lla kaverisi virtuaalikoneelle
  - Jos et pääse kaverisi virtuaalikoneelle niin kokeile windowsista puttylla
