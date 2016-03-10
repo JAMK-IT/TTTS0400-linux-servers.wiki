@@ -82,9 +82,10 @@ Nyt mennään selaimella omaan ip:hen ja laitetaan perään `/info.php`, pitäis
 
 ![](http://i.imgur.com/mWEBRYh.png)
 
-## SFTP
+## SSH & SFTP
 
-SFTP on tiedostonsiirtoprotokolla. https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol
+SSH on salattu verkkoprotokolla. https://en.wikipedia.org/wiki/Secure_Shell
+SFTP on SSH-salaukseen perustuva tiedostonsiirtoprotokolla. https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol
 
 Aloitetaan asentamalla openssh-server
 
