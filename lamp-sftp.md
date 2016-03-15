@@ -97,6 +97,6 @@ Kokeillaan ottaa toisella koneella yhteys ssh:lla. (toinen vm tai esim Putty Win
 
     ssh user@yourip
 
-Kokeillaan sen jälkeen ottaa yhteyttä sftp:llä (vaikka winscp). Onnistuuko?
+Kokeillaan sen jälkeen ottaa yhteyttä sftp:llä (vaikka winscp). Onnistuuko? 
 
 ** JATKA TÄSTÄ SITTEN ET TESTATAAN SFTP TIEDOSTOSIIRTO JA SEN JÄLKEEN ASENNETAAN PHPMYADMIN TAI SIT TEHTÄVÄKSI SE**
