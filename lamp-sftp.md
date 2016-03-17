@@ -107,3 +107,7 @@ Rajoitetaan sitten sftp-k채ytt채jien p채채sy vain yhteiseen sftp-kansioon. Tehd�
     sudo chmod go-w
 
 Menn채채n ssh konffitiedostoon `/etc/ssh/sshd_config` kirjoittamaan alas seuraavat rivit:
+
+    Match Group sftpusers
+        ForceCommand internal-sftp
+        ChrootDirectory /home/sftp
