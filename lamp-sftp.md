@@ -111,3 +111,13 @@ Mennään ssh konffitiedostoon `/etc/ssh/sshd_config` kirjoittamaan alas seuraav
     Match Group sftpusers
         ForceCommand internal-sftp
         ChrootDirectory /home/sftp
+
+Restataan palvelu `sudo /etc/init.d/ssh restart`
+
+Tämän jälkeen tehdään vielä yhteinen jakokansio:
+
+    cd sftp
+    sudo mkdir share
+    sudo chmod share g+rw
+
+Sitten restataan vielä kerran ja kokeillaan päästä palvelimelle esim. WinSCP:llä tai toisella virtuaalikoneella.
