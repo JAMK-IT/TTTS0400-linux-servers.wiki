@@ -99,10 +99,11 @@ Kokeillaan ottaa toisella koneella yhteys ssh:lla. (toinen vm tai esim Putty Win
 
 Kokeillaan sen jälkeen ottaa yhteyttä sftp:llä (vaikka winscp). Onnistuuko?
 
-Rajoitetaan sitten sftp-käyttäjien pääsy vain yhteiseen sftp-kansioon. Tehdään uusi group sftp käyttäjille
+Rajoitetaan sitten sftp-käyttäjien pääsy vain yhteiseen sftp-kansioon. Tehdään uusi group sftp käyttäjille, sekä tarvittavat kansiot:
 
     sudo addgroup sftpusers
+    sudo mkdir sftp
+    sudo chown root sftp
+    sudo chmod go-w
 
-
-
-** JATKA TÄSTÄ SITTEN ET TESTATAAN SFTP TIEDOSTOSIIRTO JA SEN JÄLKEEN ASENNETAAN PHPMYADMIN TAI SIT TEHTÄVÄKSI SE**
+Mennään ssh konffitiedostoon `/etc/ssh/sshd_config` kirjoittamaan alas seuraavat rivit:
