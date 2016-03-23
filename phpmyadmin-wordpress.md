@@ -21,4 +21,6 @@ https://wordpress.org/about/requirements/
 
     sudo /etc/init.d/apache2 restart
 
+    wget https://wordpress.org/latest.tar.gz
 
+    tar -xzvf latest.tar.gz
