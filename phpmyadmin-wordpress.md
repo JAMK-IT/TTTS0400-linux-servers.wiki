@@ -28,3 +28,7 @@ https://codex.wordpress.org/Installing_WordPress#Detailed_Instructions
     wget https://wordpress.org/latest.tar.gz
 
     tar -xzvf latest.tar.gz
+
+    sudo mysql -p
+
+    
