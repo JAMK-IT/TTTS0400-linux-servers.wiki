@@ -1,2 +1,14 @@
 # PhpMyAdmin & Wordpress
 
+
+## PhpMyAdmin
+
+    sudo apt-cache search phpmyadmin
+
+    sudo apt-get install phpmyadmin
+
+    sudo nano /etc/apache2/apache2.conf
+
+    sudo /etc/init.d/apache2 restart
+
+goto yourip/phpmyadmin
