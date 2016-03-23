@@ -12,3 +12,11 @@
     sudo /etc/init.d/apache2 restart
 
 goto yourip/phpmyadmin
+
+## Wordpress
+
+https://wordpress.org/about/requirements/
+
+    sudo a2enmod rewrite
+
+
