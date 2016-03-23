@@ -19,4 +19,6 @@ https://wordpress.org/about/requirements/
 
     sudo a2enmod rewrite
 
+    sudo /etc/init.d/apache2 restart
+
 
