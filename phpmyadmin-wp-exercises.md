@@ -1,0 +1,1 @@
+- tee uusi tietokanta käyttäen phpmyadminia ja vaihda wp:n konffeista tietokanta siihen
