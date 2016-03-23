@@ -21,6 +21,8 @@ https://wordpress.org/about/requirements/
 
     sudo /etc/init.d/apache2 restart
 
+https://codex.wordpress.org/Installing_WordPress#Detailed_Instructions
+
     sudo apt-get install ca-certificates
 
     wget https://wordpress.org/latest.tar.gz
