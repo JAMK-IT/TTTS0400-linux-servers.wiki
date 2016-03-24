@@ -25,10 +25,14 @@ https://codex.wordpress.org/Installing_WordPress#Detailed_Instructions
 
     sudo apt-get install ca-certificates
 
+    cd /var/www/html
+
     wget https://wordpress.org/latest.tar.gz
 
     tar -xzvf latest.tar.gz
 
     sudo mysql -p
 
-    
+    myslirivit
+
+    käsin wpconfiggi koska ei skulaa muuten
