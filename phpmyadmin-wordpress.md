@@ -23,7 +23,7 @@ https://wordpress.org/about/requirements/
 
 https://codex.wordpress.org/Installing_WordPress#Detailed_Instructions
 
-    sudo apt-get install ca-certificates
+    sudo apt-get install ca-certificates (jos ei jo ole)
 
     cd /var/www/html
 
@@ -31,8 +31,21 @@ https://codex.wordpress.org/Installing_WordPress#Detailed_Instructions
 
     tar -xzvf latest.tar.gz
 
+Sit mysliä
+
     sudo mysql -p
 
-    myslirivit
+    CREATE DATABASE databasename;
 
-    käsin wpconfiggi koska ei skulaa muuten
+    GRANT ALL PRIVILEGES ON databasename.* TO "wordpressusername"@"hostname"
+    IDENTIFIED BY "password";
+
+    FLUSH PRIVILEGES;
+
+    EXIT
+
+käsin wpconfiggi koska ei skulaa muuten
+
+
+
+    
