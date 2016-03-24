@@ -8,9 +8,13 @@ _WordPress is used by 59.3% of all the websites whose content management system 
 
 ## PhpMyAdmin
 
+Katsotaan millasia paketteja löytyy ja asennetaan:
+
     sudo apt-cache search phpmyadmin
 
     sudo apt-get install phpmyadmin
+
+Tämän jälkeen mennään apache2 konffeihin, includetaan phpmyadminin generoima apachekonffi ja restartataan palvelu:
 
     sudo nano /etc/apache2/apache2.conf
 
@@ -18,7 +22,7 @@ _WordPress is used by 59.3% of all the websites whose content management system 
 
     sudo /etc/init.d/apache2 restart
 
-goto yourip/phpmyadmin
+Käytäänpä sitten katsomassa toimiiko phpmyadmin palvelimella: 192.168.sun.ip/phpmyadmin
 
 ## Wordpress
 
