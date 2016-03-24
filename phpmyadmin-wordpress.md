@@ -4,7 +4,7 @@
 
 [Wordpress](https://wordpress.org/) on julkaisujärjestelmä. Erittäin suosittu. Tarvitsee LAMP-ympäristön pohjalle.
 
-    WordPress is used by 59.3% of all the websites whose content management system we know. This is 26.2% of all websites.
+_WordPress is used by 59.3% of all the websites whose content management system we know. This is 26.2% of all websites._
 
 ## PhpMyAdmin
 
