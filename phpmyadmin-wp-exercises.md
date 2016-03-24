@@ -1,1 +1,4 @@
-- tee uusi tietokanta käyttäen phpmyadminia ja vaihda wp:n konffeista tietokanta siihen
+# PhpMyAdmin & Wordpress Exercises
+
+- Tee uusi virtuaalikone ja asenna siihen LEMP-ympäristö
+- Asenna ja konffaa PhpMyAdmin ja Wordpress sen päälle
