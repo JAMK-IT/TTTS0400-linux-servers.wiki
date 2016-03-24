@@ -26,23 +26,30 @@ Käytäänpä sitten katsomassa toimiiko phpmyadmin palvelimella: 192.168.sun.ip
 
 ## Wordpress
 
+Avataan seuraava urli ja tarkistetaan mitä WP vaatii asennetuksi:
+
 https://wordpress.org/about/requirements/
+
+Wordpress vaatii apachen rewrite moduulin enabloiduksi:
 
     sudo a2enmod rewrite
 
     sudo /etc/init.d/apache2 restart
 
-https://codex.wordpress.org/Installing_WordPress#Detailed_Instructions
+Avataan sitten itse asennusohjeet: https://codex.wordpress.org/Installing_WordPress#Detailed_Instructions  
+Lataillaan wordpress wgetillä:
 
-    sudo apt-get install ca-certificates (jos ei jo ole)
+    (voi vaatia: sudo apt-get install ca-certificates)
 
     cd /var/www/html
 
     wget https://wordpress.org/latest.tar.gz
 
+Sitten puretaan "tar-pallo":
+
     tar -xzvf latest.tar.gz
 
-Sit mysliä
+Sitten lähdetään tekemään uusi tietokanta Wordpressille. Tämän voisi tehdä helposti PhpMyAdminilla mutta tehdäänpä ihan SQL:llä:
 
     sudo mysql -p
 
@@ -55,7 +62,7 @@ Sit mysliä
 
     EXIT
 
-käsin wpconfiggi koska ei skulaa muuten
+Tämän jälkeen joudumme luomaan WP:lle konffit ja laittamaan sinne tietokannan tiedot.
 
 
 
