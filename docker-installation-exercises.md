@@ -1,11 +1,13 @@
 # Docker installation & Exercise
 
+For Docker and especially for Docker-Composer we need to do some stuff. We need to modify our `sources.list`, we need to install `make`, `python-pip`. And for Contriboard we need to clone the git repository and run the Docker-Composer to put up the containers. In the end we should be able to use Contriboard from out web browser.
+
 ## Installation
 
 http://backports.debian.org/Instructions/  
 https://docs.docker.com/v1.8/installation/debian/
 
-## Exercise
+## Exercise - Running Contriboard containers
 
 https://github.com/N4SJAMK/contriboard-compose
 
