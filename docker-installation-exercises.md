@@ -20,3 +20,5 @@ https://github.com/N4SJAMK/contriboard-compose
     sudo make clone  
 
 - Let the docker-composer to build up containers from images using the docker-compose configs: `sudo docker-compose up -d`
+
+![](http://i.imgur.com/T5kN2b6.png)
