@@ -21,4 +21,6 @@ https://github.com/N4SJAMK/contriboard-compose
 
 - Let the docker-composer to build up containers from images using the docker-compose configs: `sudo docker-compose up -d`
 
+And in the end go to your ip with your web browser, you should see:
+
 ![](http://i.imgur.com/T5kN2b6.png)
