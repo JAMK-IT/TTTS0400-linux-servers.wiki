@@ -4,8 +4,7 @@ For Docker and especially for Docker-Composer we need to do some stuff. We need 
 
 ## Installation
 
-http://backports.debian.org/Instructions/  
-https://docs.docker.com/v1.8/installation/debian/
+https://docs.docker.com/engine/installation/linux/debian/
 
 ## Exercise - Running Contriboard containers
 
