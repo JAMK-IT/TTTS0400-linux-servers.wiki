@@ -16,6 +16,12 @@ Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting h
 
 # 3. Logit
 
+- vaiha apassen loglevel esim critical
+- kirjota konffeihin KAKKA
+- kato selaimesta kui hajoaa ja käy tutkii logei, mitä näkyy?
+- laske loglevelii vähä alaspäi ja hae selaimella joku resurssi mitä ei ole
+- mitä löytyy?
+
 # 4. Wordpress
 
 - Asennetaan WP
