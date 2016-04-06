@@ -2,8 +2,22 @@
 
 Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting hard drive ja valitse lataamasi image. Laita bridged verkkokortti. Tunnukset wanhakunnon: user/user
 
-# SSH
+# 1. SSH
 
 - Asenna openssh-server
 - Ota yhteys virtuaalikoneeseesi Windowsista käyttämällä Putty Tray (tai putty) ssh-ohjelmaa
  - Voit halutessasi tehdä loppulabran vaikka Puttyn läpi. Puttyllä voit pastea helposti rivejä (huom: Puttyn paste saattaa olla right-click :hankey:)
+
+# 2. LAMP
+
+- Asenna Apache
+- Asenna MySql
+- Asenna PHP5
+
+# 3. Logit
+
+# 4. Wordpress
+
+- Asennetaan WP
+- Tietokanta SQL:llällä
+- Katotaa pyöriikö
