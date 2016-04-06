@@ -17,14 +17,8 @@ Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting h
 # 3. Logit
 
 - Mene selaimella virtuaalikoneen ip:seen ja koita requestaa kissa.php
-- Etsi nyt logeista merkintä tästä requestista
-- Muuta apachen konffeista logitasoksi critical, käy uusiksi requestaamassa kissa.php ja käy katsomassa tuleeko logeihin
-
-- vaiha apassen loglevel esim critical
-- kirjota konffeihin KAKKA
-- kato selaimesta kui hajoaa ja käy tutkii logei, mitä näkyy?
-- laske loglevelii vähä alaspäi ja hae selaimella joku resurssi mitä ei ole
-- mitä löytyy?
+- Etsi nyt logeista merkintä tästä requestista, mistä kaikkialta merkintä löytyy?
+- Muuta apachen konffeista logitasoksi crit, käy uusiksi requestaamassa kissa.php ja käy katsomassa tuleeko logeihin enää merkintää
 
 # 4. Wordpress
 
