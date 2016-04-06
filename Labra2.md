@@ -18,6 +18,7 @@ Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting h
 
 - Mene selaimella virtuaalikoneen ip:seen ja koita requestaa kissa.php
 - Etsi nyt logeista merkintä tästä requestista
+- Muuta apachen konffeista logitasoksi critical, käy uusiksi requestaamassa kissa.php ja käy katsomassa tuleeko logeihin
 
 - vaiha apassen loglevel esim critical
 - kirjota konffeihin KAKKA
