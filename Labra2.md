@@ -10,9 +10,9 @@ Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting h
 
 # 2. LAMP
 
-- Asenna Apache
-- Asenna MySql
-- Asenna PHP5
+- Asenna apache2
+- Asenna mysql-server
+- Asenna php5 ja php5-mysql
 
 # 3. Logit
 
