@@ -18,7 +18,7 @@ Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting h
 
 - Mene selaimella virtuaalikoneen ip:seen ja koita requestaa kissa.php
 - Etsi nyt logeista merkintä tästä requestista, mistä kaikkialta merkintä löytyy?
-- Muuta apachen konffeista logitasoksi crit, käy uusiksi requestaamassa kissa.php ja käy katsomassa tuleeko logeihin enää merkintää
+- Muuta apachen konffeista logitasoksi crit, käy requestaamassa koira.php ja käy katsomassa tuleeko logeihin enää merkintää
 
 # 4. Wordpress
 
