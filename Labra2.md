@@ -32,6 +32,10 @@ Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting h
 
 ## 4. Wordpress
 
+kesken:
+
 - Asennetaan WP
+ - Tarkasta php logs
 - Tietokanta SQL:llällä
+ - Tarkasta logs
 - Katotaa pyöriikö
