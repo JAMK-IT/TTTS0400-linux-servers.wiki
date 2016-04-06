@@ -8,7 +8,7 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 
 # Tehtävät
 
-Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting hard drive ja valitse lataamasi image. Laita bridged verkkokortti. Tunnukset wanhakunnon: user/user
+Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting hard drive ja valitse lataamasi image. Laita bridged verkkokortti. Tunnukset wanhakunnon: user/user ja rootin passu: root66
 
 ## 1. SSH
 
