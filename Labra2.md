@@ -16,6 +16,9 @@ Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting h
 
 # 3. Logit
 
+- Mene selaimella virtuaalikoneen ip:seen ja koita requestaa kissa.php
+- Etsi nyt logeista merkintä tästä requestista
+
 - vaiha apassen loglevel esim critical
 - kirjota konffeihin KAKKA
 - kato selaimesta kui hajoaa ja käy tutkii logei, mitä näkyy?
