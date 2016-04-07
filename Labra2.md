@@ -10,6 +10,8 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 
 Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting hard drive ja valitse lataamasi image. Laita bridged verkkokortti. Tunnukset wanhakunnon: user/user ja rootin passu: root66
 
+Vanhojen matskujen lisäksi tarvitsette varmasti esim. Wordpressin dokumentaatioita. Niihin löytyy linkit suoraan matskuista!
+
 **Dokumentoi asennuksien vaiheet hyvin ja testaa toimivuus. Opettajan tulee pystyä olemaan varma dokumentaatiosta että asiat oikeasti toimii.**
 
 ## 1. SSH
