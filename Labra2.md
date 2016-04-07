@@ -35,7 +35,6 @@ Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting h
 kesken:
 
 - Asennetaan WP
- - Tarkasta php logs
 - Tietokanta SQL:llällä
- - Tarkasta logs
-- Katotaa pyöriikö
+ - HUOM: vaihda oma dabatasename, username, hostiksi localhost ja oma passu!
+- Asentakaa loppuun niin että
