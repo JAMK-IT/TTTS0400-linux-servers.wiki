@@ -29,7 +29,7 @@ Vanhojen matskujen lisäksi tarvitsette varmasti esim. Wordpressin dokumentaatio
 ## 3. Logit
 
 - Mene selaimella virtuaalikoneen ip:seen ja koita requestaa kissa.php
-- Etsi nyt apachen logeista merkintä tästä requestista, mistä kaikkialta merkintä löytyy?
+- Etsi nyt apachen logeista merkintä tästä requestista, mistä kaikkialta merkintä löytyy? (joutunee mennä rootilla)
 - Muuta apachen konffeista logitasoksi crit, käy requestaamassa koira.php ja käy katsomassa tuleeko logeihin enää merkintää
 
 ## 4. Wordpress
