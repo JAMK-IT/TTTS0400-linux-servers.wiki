@@ -32,9 +32,7 @@ Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting h
 
 ## 4. Wordpress
 
-kesken:
-
 - Asennetaan WP
 - Tietokanta SQL:llällä
  - HUOM: vaihda oma dabatasename, username, hostiksi localhost ja oma passu! Tarkkana minkä rivin lopuksi puolipisteet ja minkä jälkeen vain enter. Opettaja voi auttaa tässä jos tulee ongelmia.
-- Asentakaa loppuun niin että
+- Menkää selaimellanne omaip/wordpress ja asentakaa wp loppuun siihen asti että näette login-screenin
