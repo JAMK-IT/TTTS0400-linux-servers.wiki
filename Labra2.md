@@ -37,5 +37,5 @@ Vanhojen matskujen lisäksi tarvitsette varmasti esim. Wordpressin dokumentaatio
 - Asennetaan Wordpress
 - Tietokanta SQL:llällä
  - HUOM: vaihda oma dabatasename, username, hostiksi localhost ja oma passu! Tarkkana minkä rivin lopuksi puolipisteet ja minkä jälkeen vain enter. Opettaja voi auttaa tässä jos tulee ongelmia.
-- Konfiguraation voi tehdä käsin wp-config-sample:sta tai autoconfiguraatiolla
+- Konfiguraation voi tehdä käsin wp-config-sample:sta tai autoconfiguraatiolla. (mikäli teet autokonfiguraatiolla niin käy tarkistamassa konffit kuitenkin vaikka nanolla!)
 - Menkää selaimellanne omaip/wordpress ja asentakaa wp loppuun siihen asti että näette login-screenin
