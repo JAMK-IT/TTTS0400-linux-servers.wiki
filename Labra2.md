@@ -12,7 +12,7 @@ Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting h
 
 Vanhojen matskujen lisäksi tarvitsette varmasti esim. Wordpressin dokumentaatioita. Niihin löytyy linkit suoraan matskuista!
 
-**Dokumentoi asennuksien vaiheet hyvin ja testaa toimivuus. Opettajan tulee pystyä olemaan varma dokumentaatiosta että asiat oikeasti toimii.**
+**Dokumentoi asennuksien vaiheet hyvin ja testaa toimivuus. Opettajan tulee pystyä olemaan varma dokumentaation luettua että asiat oikeasti toimii!**
 
 ## 1. SSH
 
