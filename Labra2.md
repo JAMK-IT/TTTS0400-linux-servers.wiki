@@ -18,7 +18,7 @@ Vanhojen matskujen lisäksi tarvitsette varmasti esim. Wordpressin dokumentaatio
 
 - Asenna openssh-server
 - Ota yhteys virtuaalikoneeseesi Windowsista käyttämällä Putty Tray (tai putty) ssh-ohjelmaa
- - Voit halutessasi tehdä loppulabran vaikka Puttyn läpi. Puttyllä voit pastea helposti rivejä (huom: Puttyn paste saattaa olla right-click :hankey:)
+ - Voit halutessasi tehdä loppulabran vaikka Puttyn läpi. Puttyllä pasteeminen voi olla helpompaa. (huom: Puttyn paste saattaa olla right-click :hankey:)
 
 ## 2. LAMP
 
