@@ -8,7 +8,7 @@ Dokumentti palautetaan Optimaan tunnin päätyttyä. Tehtävä arvioidaan hyväk
 
 # Tehtävät
 
-Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting hard drive ja valitse lataamasi image. Laita bridged verkkokortti. Tunnukset wanhakunnon: user/user ja rootin passu: root66
+Hae ghostilta labra64 tai labra32 image, tee uusi virtuaalikone, use excisting hard drive ja valitse lataamasi image. Laita bridged verkkokortti. Tunnukset wanhakunnon: user/user ja rootin passu: root66 Sudo-oikeudet löytyy.
 
 Vanhojen matskujen lisäksi tarvitsette varmasti esim. Wordpressin dokumentaatioita. Niihin löytyy linkit suoraan matskuista!
 
@@ -37,4 +37,5 @@ Vanhojen matskujen lisäksi tarvitsette varmasti esim. Wordpressin dokumentaatio
 - Asennetaan Wordpress
 - Tietokanta SQL:llällä
  - HUOM: vaihda oma dabatasename, username, hostiksi localhost ja oma passu! Tarkkana minkä rivin lopuksi puolipisteet ja minkä jälkeen vain enter. Opettaja voi auttaa tässä jos tulee ongelmia.
+- Konfiguraatio kannattanee tehdä käsin wp-config-sample:sta, viimeksi oli porukalla ongelmia autoconfiguraation kanssa.
 - Menkää selaimellanne omaip/wordpress ja asentakaa wp loppuun siihen asti että näette login-screenin
