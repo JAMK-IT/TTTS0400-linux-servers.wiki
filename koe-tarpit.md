@@ -1,4 +1,4 @@
-# Koe-tärpit
+# Kokeesta
 
 Koe tehdään kirjallisena tietokoneet suljettuina, materiaalit eivät ole käytössä kokeen aikana. Kokeen yhteydessä myös kurssipalaute (myös script-kurssilta).
 
